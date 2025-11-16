@@ -1,6 +1,6 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { CarritoPaypalController } from './carrito-paypal.controller';
-import { CarritoPaypalService } from './carrito-paypal.service';
+import { CarritoService } from './carrito-paypal.service';
 
 describe('CarritoPaypalController', () => {
   let controller: CarritoPaypalController;
@@ -8,7 +8,7 @@ describe('CarritoPaypalController', () => {
   beforeEach(async () => {
     const module: TestingModule = await Test.createTestingModule({
       controllers: [CarritoPaypalController],
-      providers: [CarritoPaypalService],
+      providers: [CarritoService],
     }).compile();
 
     controller = module.get<CarritoPaypalController>(CarritoPaypalController);
